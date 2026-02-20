@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GadgetHub.Domain", "GadgetHub.Domain\GadgetHub.Domain.csproj", "{728D49FF-9222-433E-8AD6-C3B47574CFA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GadgetHub.WebUI", "GadgetHub.WebUI\GadgetHub.WebUI.csproj", "{FBF39096-AE7C-4BCB-B811-788C7B3DB8A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{728D49FF-9222-433E-8AD6-C3B47574CFA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{728D49FF-9222-433E-8AD6-C3B47574CFA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{728D49FF-9222-433E-8AD6-C3B47574CFA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{728D49FF-9222-433E-8AD6-C3B47574CFA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBF39096-AE7C-4BCB-B811-788C7B3DB8A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBF39096-AE7C-4BCB-B811-788C7B3DB8A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBF39096-AE7C-4BCB-B811-788C7B3DB8A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBF39096-AE7C-4BCB-B811-788C7B3DB8A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {390AAF05-FAD9-4019-A1F8-5457F0F17F3C}
+	EndGlobalSection
+EndGlobal

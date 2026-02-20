@@ -1,0 +1,33 @@
+﻿@using GadgetHub.Domain.Entities
+@model IEnumerable<Gadget>
+
+@{
+    ViewBag.Title = "Gadgets";
+}
+
+<h2>Gadget List</h2>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var g in Model)
+        {
+            <tr>
+                <td>@g.Name</td>
+                <td>@g.Description</td>
+                <td>
+                    @(g.Price > 0 ? g.Price.ToString("c") : "")
+                </td>
+            </tr>
+        }
+    </tbody>
+
+</table>
